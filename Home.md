@@ -1,3 +1,5 @@
+This page is here: https://github.com/VeronicaJinTheNazarene/Repository-124/wiki
+
 Welcome to the Repository-124 wiki! 
 
 "home" == ⌂
